@@ -1,0 +1,6 @@
+/* ================= CSS/style.css ================= */
+ body{transition:0.3s;} 
+ 
+.hero{height:40vh;background:linear-gradient(25deg,#0d6efd,#6610f2);}
+ 
+ .card:hover{transform:scale(1.05);transition:0.3s;}
